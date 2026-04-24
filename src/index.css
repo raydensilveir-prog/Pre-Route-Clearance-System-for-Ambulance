@@ -1,0 +1,343 @@
+/* index.css */
+html, body{
+  /* background-image: url(one.jpg); */
+  /* background:  black; */
+  /* background-image: url(./images/back1.jpg); */
+background-size: cover;
+background-position: center;
+margin: 0%;
+padding: 0%;
+
+height: 100%;
+  /* overflow: auto; This ensures that scrolling is enabled */
+}
+
+.home-container {
+  min-height: 100vh; /* Or your desired height */
+  overflow: auto; /* This allows scrolling within the container if content overflows */
+  /* background-image: linear-gradient(to bottom right, red, white , green); */
+  background-color: rgb(46 41 41);
+  
+
+text-align: center;
+/* background-image: url('bg1.jpg'); *
+/* background-color: aqua; */
+background-size: cover;
+color: white;
+position: relative;
+min-height: 100vh;
+}
+
+ /* Sidebar CSS */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Ensures the content is spaced out */
+  height: 100%;
+position: fixed;
+left: 0;
+top: 0;
+width: 250px;
+height: 100%;
+background: #333;
+transform: translateX(-100%);
+transition: transform 0.3s ease;
+padding: 20px;
+z-index: 1000;
+}
+.sidebar-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.sidebar.open {
+transform: translateX(0);
+}
+
+.sidebar ul {
+list-style-type: none;
+padding: 0;
+}
+
+.sidebar ul li {
+padding: 10px 0;
+color: white;
+}
+
+.home-header {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+padding: 20px;
+position: relative;
+z-index: 100;
+
+  font-family: "Martian Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.sidebar-toggle {
+position: fixed;
+left: 20px;
+top: 20px;
+font-size: 24px;
+cursor: pointer;
+background: none;
+border: none;
+color: white;
+}
+
+
+
+.sidebar-btn {
+display: block; /* Ensure buttons take full width of the sidebar */
+background-color: #007bff; /* Example color - blue */
+color: white;
+padding: 10px;
+margin-bottom: 10px; /* Space between buttons */
+border: none;
+border-radius: 4px;
+cursor: pointer;
+width: 100%; /* Fill the sidebar width */
+box-sizing: border-box; /* Include padding and border in the element's total width */
+}
+
+.sidebar-btn:hover {
+background-color: #0056b3; /* Darker shade of blue for hover state */
+}
+.close-sidebar {
+position: absolute;
+top: 10px;
+right: 10px;
+background-color: #ff0000; /* Red color for visibility */
+color: white;
+border: none;
+border-radius: 50%;
+cursor: pointer;
+font-size: 20px;
+line-height: 20px;
+width: 30px;
+height: 30px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.close-sidebar:hover {
+background-color: #cc0000; /* Darker shade of red on hover */
+}
+
+
+
+
+/* .map-container {
+  font-size: 23px;
+width: 80%;
+height: 300px;
+margin: 0px auto;
+font-family: "Martian Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+} */
+.map-container {
+  width: 70%;
+  height: 300px;
+  margin: 20px auto; /* Adjust if needed to create space around */
+  display: flex;
+  justify-content: center; /* Center map container's content horizontally */
+}
+
+.map-image{
+  /* width: 80%;
+height: 300px;
+background-color: #ddd;
+margin: 20px auto; */
+
+/* font-size: 23px;
+width: 80%; */
+border-radius: 20px;
+width: 117%;
+/* height: 388px; */
+/* background-color: #ddd; */
+/* margin: 20px auto; */
+}
+/* .taskbar {
+background-color: #f8f9fa;
+color: black;
+padding: 10px;
+width: 80%;
+margin: auto;
+} */
+
+.home-footer button {
+padding: 10px 20px;
+margin-top: 10px;
+}
+
+
+
+/* Profile Section */
+.user-profile {
+display: flex;
+align-items: center;
+padding: 20px;
+margin-bottom: 20px; /* Space between profile and buttons */
+}
+
+.user-photo {
+width: 50px; /* Adjust size as needed */
+height: 50px; /* Adjust size as needed */
+border-radius: 50%; /* Creates the circular frame */
+margin-right: 10px; /* Space between photo and username */
+object-fit: cover; /* Ensures the image covers the frame */
+}
+
+.user-name {
+color: white; /* Choose a color that fits your sidebar's theme */
+font-weight: bold;
+}
+
+.sidebar-btn {
+display: block;
+background-color: #007bff;
+color: white;
+padding: 10px;
+margin-bottom: 10px;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+width: 100%;
+box-sizing: border-box;
+}
+.sidebar-btn:hover {
+background-color: #0056b3;
+}
+
+
+.logout{
+  /* position: relative;
+  top: 310px; */
+  /* top: 518px; */
+  margin-top: auto;
+}
+.logout1{
+  display: block;
+background-color: red;
+color: white;
+padding: 10px;
+margin-bottom: 10px;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+width: 100%;
+box-sizing: border-box;
+}
+.logout1:hover{
+  background-color: #df2b1eb4;
+}
+
+
+
+
+/* Search Bar CSS */
+/* .search-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+} */
+.search-container {
+  display: flex;
+  justify-content: center; /* Center search bar horizontally */
+  flex-direction: column; /* Stack elements vertically */
+  align-items: center; /* Align items in the center of the container */
+  margin-top: 39px; /* Space between map and search bar */
+}
+
+/* .search-input {
+  border: none;
+  padding: 10px;
+  margin-right: 5px;
+  font-size: 16px;
+  border-radius: 5px;
+} */
+.search-input {
+  width: 20%; /* Adjust based on desired width of the input field */
+  padding: 10px;
+  margin-bottom: 10px; /* Space between input and button */
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  /* border: 2px solid #ddd;  */
+  /* Add a border to the input */
+}
+
+.search-btn {
+  padding: 10px;
+  background-color: #0056b3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.search-input:focus, .search-btn:focus {
+  outline: none;
+}
+
+.search-btn:hover {
+  background-color: #0056b3;
+}
+
+
+/* Submit Button Styles */
+/* .submit-btn {
+  display: block;
+  background-color: #4CAF50; 
+  color: white;
+  padding: 8px 25px;
+  margin: 20px auto;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s; 
+  margin-top: 94px;
+  font-size: 25px;
+} */
+.submit-btn {
+
+  width: 16%; /* Adjust based on desired width of the button */
+  padding: 8px 25px;
+  margin-top: 0; /* Align directly below the search bar */
+  font-size: 16px;
+  background-color: #4CAF50; 
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s; 
+  font-size: 25px;
+}
+@media (max-width: 768px) {
+  .search-input, .submit-btn {
+    width: 80%; /* Increase width on smaller screens */
+  }
+}
+.submit-btn:hover {
+  transform: scale(1.05); /* Slightly enlarge button on hover */
+}
+
+/* General Button Hover Effect */
+.button:hover, .sidebar-btn:hover, .search-btn:hover, .submit-btn:hover {
+  opacity: 0.8; /* Make button slightly transparent on hover */
+}
